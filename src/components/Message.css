@@ -1,0 +1,17 @@
+.message {
+  padding: 8px 12px;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  max-width: 70%;
+}
+
+.message.bot {
+  background: #f0f0ff;
+  color: #000;
+}
+
+.message.user {
+  background: #c0b3ff;
+  color: #000;
+  margin-left: auto;
+}

@@ -1,0 +1,26 @@
+.sidebar {
+  background: #333;
+  color: white;
+  padding: 16px;
+  width: 220px;
+  margin: 16px;
+  border-radius: 8px;
+}
+
+.sidebar h1 {
+  margin-top: 0;
+  margin-bottom: 12px;
+  font-size: 20px;
+}
+
+.sidebar-item {
+  background: #444;
+  padding: 8px;
+  border-radius: 4px;
+  margin-bottom: 8px;
+}
+
+.sidebar-item.active {
+  background: #666;
+  font-weight: bold;
+}
