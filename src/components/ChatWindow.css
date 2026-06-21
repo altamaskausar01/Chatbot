@@ -14,19 +14,20 @@
 
 .button-input {
   display: flex;
+  color: aqua;
 }
 
 .button-input input {
   flex: 1;
   padding: 8px;
-  border: 1px solid #ccc;
+  border: 1px solid #1fb88f;
   border-radius: 4px;
 }
 
 .button-input button {
   padding: 8px 16px;
   margin-left: 8px;
-  border: 1px solid #888;
-  background: #eee;
+  border: 1px solid #d7d5d5;
+  background: #120fdc;
   cursor: pointer;
 }
